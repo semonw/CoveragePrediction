@@ -5,11 +5,10 @@ import com.wireless.pathloss.param.PropagationParameters;
 
 /**
  * COST 231 Hata 传播模型
- * 适用于城市微蜂窝，频率范围: 150-2000MHz
+ * 适用于城市微蜂窝，频率范围: 1500-2000MHz
  * 是Okumura-Hata模型的扩展
  * <p>
- * 公式: L = 46.3 + 33.9log10(f) - 13.82log10(hb) - a(hm)
- * + (44.9 - 6.55log10(hb))log10(d) + CM
+ * 该模型适用于频率范围为1500MHz到2000MHz，并且宏站高度普遍比周边的楼房高度要高
  */
 public class Cost231Model implements PropagationModel {
 
