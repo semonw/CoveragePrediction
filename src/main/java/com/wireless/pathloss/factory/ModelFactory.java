@@ -22,12 +22,14 @@ public class ModelFactory {
                 return new FreeSpaceModel();
 
             case "HATA":
-            case "OKUMURA_HATA":
                 return new HataModel();
 
             case "COST231":
             case "COST_231":
                 return new Cost231Model();
+
+            case "OKUMURA_HATA":
+                return new OkumuraHataModel();
 
             case "3GPP":
             case "GPP38901":
@@ -42,14 +44,14 @@ public class ModelFactory {
     /**
      * 根据环境类型自动选择推荐模型
      *
-     * @param env      环境类型
+     * @param env       环境类型
      * @param frequency 频率 (MHz)
      * @return 推荐模型
      */
     public static PropagationModel getRecommendedModel(EnvironmentType env, double frequency) {
         // 3GPP 38.901 支持高频(>6GHz)和低频
         if (frequency >= 500 || env == EnvironmentType.UMI
-            || env == EnvironmentType.UMA || env == EnvironmentType.INH) {
+                || env == EnvironmentType.UMA || env == EnvironmentType.INH) {
             return new Gpp38901Model();
         }
 

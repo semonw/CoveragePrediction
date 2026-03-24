@@ -43,30 +43,6 @@
                 </configuration>
             </plugin>
 
-            <!-- Jar plugin -->
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-jar-plugin</artifactId>
-                <version>3.3.0</version>
-                <configuration>
-                    <archive>
-                        <manifest>
-                            <mainClass>com.wireless.pathloss.Main</mainClass>
-                        </manifest>
-                    </archive>
-                </configuration>
-            </plugin>
-
-            <!-- Exec plugin for running main class -->
-            <plugin>
-                <groupId>org.codehaus.mojo</groupId>
-                <artifactId>exec-maven-plugin</artifactId>
-                <version>3.1.0</version>
-                <configuration>
-                    <mainClass>com.wireless.pathloss.Main</mainClass>
-                </configuration>
-            </plugin>
-
             <!-- JUnit plugin -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

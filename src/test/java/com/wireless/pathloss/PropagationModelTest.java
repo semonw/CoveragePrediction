@@ -6,7 +6,7 @@ import com.wireless.pathloss.model.PropagationModel;
 import com.wireless.pathloss.param.EnvironmentType;
 import com.wireless.pathloss.param.PropagationParameters;
 
-public class Main {
+public class PropagationModelTest {
 
     public static void main(String[] args) {
         // 创建参数
